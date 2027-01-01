@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oluyide Samuel Gbolahan — Data Analyst Portfolio</title>
+  <meta name="description" content="Data Analyst in Abuja, Nigeria specializing in SQL, Power BI, Microsoft Excel, Tableau, and Python. Open to Remote, Hybrid, and On-site Data & BI Analyst roles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Oluyide Samuel Gbolahan</span>
+        <span class="brand-role">Data Analyst</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-main">
+          <div class="availability-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Abuja, Nigeria · Open to Remote, Hybrid &amp; On-site Roles
+          </div>
+          <h1>Turning messy operational data into clear SQL pipelines and decision-ready dashboards.</h1>
+          <p class="hero-summary">
+            I am <strong>Oluyide Samuel Gbolahan</strong>, a Data Analyst trained in <strong>SQL, Power BI, Microsoft Excel, Tableau, and Python</strong> (Data Analysis with Python certified by <strong>New Horizons</strong>). I build structured data-cleaning workflows and executive reporting tools for Data Analyst, Business Intelligence, and Operations Analytics teams.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Case Studies</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+
+        <aside class="hero-metrics" aria-label="Portfolio highlights">
+          <div class="metric-box">
+            <span class="metric-value">72.58M kg</span>
+            <span class="metric-label">Agricultural yield audited &amp; modeled in SQL + Power BI</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-value">₦165M</span>
+            <span class="metric-label">Multi-state retail revenue &amp; margin analyzed</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-value">4 Core Tools</span>
+            <span class="metric-label">SQL · Power BI · Excel · Tableau (+ Python certified)</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-value">New Horizons</span>
+            <span class="metric-label">Certified in Data Analysis with Python</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects / Case Studies -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2>Case Studies &amp; Dashboards</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by tool">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="sql">SQL</button>
+            <button class="filter-btn" data-filter="powerbi">Power BI</button>
+            <button class="filter-btn" data-filter="tableau">Tableau</button>
+            <button class="filter-btn" data-filter="excel">Excel</button>
+          </div>
+        </div>
+
+        <div class="case-studies">
+          <!-- Case Study 1: GreenHarvest -->
+          <article class="case-card featured-case" data-tools="sql powerbi tableau">
+            <div class="case-content">
+              <div class="case-meta">
+                <span class="case-tag">Flagship End-to-End Project</span>
+                <div class="tool-list">
+                  <span>SQL (MySQL / SQLite)</span>
+                  <span>Power BI</span>
+                  <span>Tableau Public</span>
+                </div>
+              </div>
+              <h3>GreenHarvest Agritech — Yield, Input Efficiency &amp; Post-Harvest Loss</h3>
+              <p class="case-intro">
+                Audited and modeled 1,500 farm harvest and delivery records to pinpoint why crop yields varied across zones and where post-harvest financial losses were concentrated.
+              </p>
+
+              <div class="case-breakdown">
+                <div>
+                  <h4>Business Problem</h4>
+                  <p>Raw operational tables contained duplicate rows, text placeholders (<code>'unknown'</code>, <code>'N/A'</code>), negative yields, reused <code>HarvestID</code>s, and farms with impossible plot-to-farm sizes—skewing management KPIs.</p>
+                </div>
+                <div>
+                  <h4>Analytical Approach</h4>
+                  <p>Built chained SQL views (<code>v_harvest_base</code>, <code>v_crop_benchmark</code>, <code>v_harvest_clean</code>) enforcing data-quality rules, excluded farms with &ge;25% impossible records, then built a 3-page Power BI report and a Tableau field-visit priority dashboard.</p>
+                </div>
+              </div>
+
+              <div class="kpi-strip">
+                <div class="kpi-item">
+                  <strong>72,582,491 kg</strong>
+                  <span>Total Valid Yield</span>
+                </div>
+                <div class="kpi-item">
+                  <strong>8,067.8 kg/ha</strong>
+                  <span>Weighted Yield / Ha</span>
+                </div>
+                <div class="kpi-item">
+                  <strong>44.4%</strong>
+                  <span>Best vs. Worst Farm Gap</span>
+                </div>
+                <div class="kpi-item">
+                  <strong>14.8% (19.22M)</strong>
+                  <span>Spoilage Rate &amp; Loss Value</span>
+                </div>
+              </div>
+
+              <p class="case-finding">
+                <strong>Key Recommendation:</strong> Prioritize High-Priority farms (led by Rowland Farms at 1.13M loss value) and expand cold-chain access—<strong>14.19M</strong> of total loss occurred on harvests without confirmed cold chain. Flagged 4 farms with 29%–82% impossible records for data correction before performance review.
+              </p>
+
+              <div class="case-actions">
+                <button class="btn btn-secondary btn-sm" data-sql-modal="greenharvest">Inspect SQL Deliverable</button>
+                <a href="greenharvest_queries.sql" download class="btn btn-link">Download .sql</a>
+              </div>
+            </div>
+
+            <div class="case-visual">
+              <div class="viewer-tabs" role="tablist" aria-label="GreenHarvest dashboard views">
+                <button class="viewer-tab active" data-img="assets/images/greenharvest-pbi-yield.png" data-caption="GreenHarvest Power BI — Page 1: Yield Overview (1,500 records, 72.58M kg total yield)">Power BI: Yield</button>
+                <button class="viewer-tab" data-img="assets/images/greenharvest-pbi-input.png" data-caption="GreenHarvest Power BI — Page 2: Input Efficiency (Fertiliser, Irrigation &amp; Rainfall bands)">Power BI: Inputs</button>
+                <button class="viewer-tab" data-img="assets/images/greenharvest-pbi-spoilage.png" data-caption="GreenHarvest Power BI — Page 3: Post-Harvest Loss (14.8% spoilage, 14.19M loss without cold chain)">Power BI: Loss</button>
+                <button class="viewer-tab" data-img="assets/images/greenharvest-tableau-priority.png" data-caption="GreenHarvest Tableau Public — Field Team Priority Dashboard (Support Tiers 1–4)">Tableau: Field Priority</button>
+              </div>
+              <figure class="dashboard-frame">
+                <img src="assets/images/greenharvest-pbi-yield.png" alt="GreenHarvest Agritech Power BI Yield Overview dashboard" class="zoomable-img" loading="lazy" />
+                <figcaption>GreenHarvest Power BI — Page 1: Yield Overview (click image to enlarge)</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <!-- Case Study 2: Nexus Technology Retail -->
+          <article class="case-card" data-tools="powerbi excel">
+            <div class="case-content">
+              <div class="case-meta">
+                <span class="case-tag">Retail &amp; Margin Analytics</span>
+                <div class="tool-list">
+                  <span>Power BI</span>
+                  <span>Microsoft Excel</span>
+                </div>
+              </div>
+              <h3>Nexus Technology Retail — Multi-State Sales &amp; Profitability</h3>
+              <p class="case-intro">
+                Analyzed electronics and office-tech transactions across six Nigerian states to track revenue, profit margins, discount impact, and top-performing sales reps.
+              </p>
+
+              <div class="case-breakdown">
+                <div>
+                  <h4>Business Problem</h4>
+                  <p>Management lacked a unified view of how discounts and product mix affected net profitability across Corporate, SME, and Individual segments.</p>
+                </div>
+                <div>
+                  <h4>Analytical Approach</h4>
+                  <p>Structured raw transactional records in Excel (Pivot Tables &amp; wireframe dashboard) and built an interactive Power BI report with Category, Month, State, and Segment slicers.</p>
+                </div>
+              </div>
+
+              <div class="kpi-strip">
+                <div class="kpi-item">
+                  <strong>₦165M</strong>
+                  <span>Total Revenue</span>
+                </div>
+                <div class="kpi-item">
+                  <strong>₦21M (13%)</strong>
+                  <span>Total Profit &amp; Margin</span>
+                </div>
+                <div class="kpi-item">
+                  <strong>806 / 120</strong>
+                  <span>Units Sold / Transactions</span>
+                </div>
+                <div class="kpi-item">
+                  <strong>4%</strong>
+                  <span>Average Discount</span>
+                </div>
+              </div>
+
+              <p class="case-finding">
+                <strong>Key Finding:</strong> Computing led category revenue (₦107M, driven by Laptops at ₦57M), while Lagos accounted for the largest regional share (₦42M / 25.3%).
+              </p>
+            </div>
+
+            <div class="case-visual">
+              <div class="viewer-tabs" role="tablist" aria-label="Nexus dashboard views">
+                <button class="viewer-tab active" data-img="assets/images/nexus-pbi-retail.png" data-caption="Nexus Technology Retail — Power BI Executive Dashboard (₦165M Revenue, 13% Margin)">Power BI View</button>
+                <button class="viewer-tab" data-img="assets/images/nexus-excel-retail.png" data-caption="Nexus Technology — Excel Sales Performance Dashboard with State &amp; Category Slicers">Excel View</button>
+              </div>
+              <figure class="dashboard-frame">
+                <img src="assets/images/nexus-pbi-retail.png" alt="Nexus Technology Retail Power BI dashboard" class="zoomable-img" loading="lazy" />
+                <figcaption>Nexus Technology Retail — Power BI Executive Dashboard (click image to enlarge)</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <!-- Case Study 3: Bike Sales Analysis -->
+          <article class="case-card" data-tools="powerbi excel">
+            <div class="case-content">
+              <div class="case-meta">
+                <span class="case-tag">Customer Segmentation</span>
+                <div class="tool-list">
+                  <span>Power BI</span>
+                  <span>Microsoft Excel</span>
+                </div>
+              </div>
+              <h3>Bike Sales &amp; Customer Demographics Analysis</h3>
+              <p class="case-intro">
+                Cleaned customer purchase records and built parallel Excel and Power BI dashboards to uncover which buyer segments drive unit volume and revenue.
+              </p>
+
+              <div class="case-breakdown">
+                <div>
+                  <h4>Business Problem</h4>
+                  <p>Raw customer data had inconsistent categorical labels (e.g., typoed education values) and no clear breakdown by commute distance or occupation.</p>
+                </div>
+                <div>
+                  <h4>Analytical Approach</h4>
+                  <p>Standardized demographic fields during data cleaning, then built interactive slicers for Education and Commute Distance alongside monthly and product-type trends.</p>
+                </div>
+              </div>
+
+              <div class="kpi-strip">
+                <div class="kpi-item">
+                  <strong>583K</strong>
+                  <span>Total Revenue</span>
+                </div>
+                <div class="kpi-item">
+                  <strong>488</strong>
+                  <span>Bikes Sold</span>
+                </div>
+                <div class="kpi-item">
+                  <strong>1,009</strong>
+                  <span>Total Customers</span>
+                </div>
+                <div class="kpi-item">
+                  <strong>0.31M</strong>
+                  <span>Sport Bike Revenue</span>
+                </div>
+              </div>
+
+              <p class="case-finding">
+                <strong>Key Finding:</strong> Electric Bikes led unit volume (184 units), while Sport Bikes generated the highest revenue (0.31M). Professionals were the top-spending occupation (177K), with sales peaking in February (133K).
+              </p>
+            </div>
+
+            <div class="case-visual">
+              <div class="viewer-tabs" role="tablist" aria-label="Bike Sales dashboard views">
+                <button class="viewer-tab active" data-img="assets/images/bike-pbi-sales.png" data-caption="Bike Sales Analysis — Power BI Dashboard (583K Revenue, 488 Bikes Sold)">Power BI View</button>
+                <button class="viewer-tab" data-img="assets/images/bike-excel-sales.png" data-caption="Bike Sales Analysis — Excel Pivot Dashboard with Education &amp; Commute Slicers">Excel View</button>
+              </div>
+              <figure class="dashboard-frame">
+                <img src="assets/images/bike-pbi-sales.png" alt="Bike Sales Analysis Power BI dashboard" class="zoomable-img" loading="lazy" />
+                <figcaption>Bike Sales Analysis — Power BI Dashboard (click image to enlarge)</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <!-- Case Study 4: OG Groceries & Lagos Mart SQL -->
+          <article class="case-card" data-tools="powerbi sql">
+            <div class="case-content">
+              <div class="case-meta">
+                <span class="case-tag">Unit Economics &amp; Relational SQL</span>
+                <div class="tool-list">
+                  <span>Power BI</span>
+                  <span>SQL (MySQL)</span>
+                </div>
+              </div>
+              <h3>OG Groceries Margin Tracking &amp; Lagos Mart SQL Analysis</h3>
+              <p class="case-intro">
+                Evaluated product-level revenue versus production cost in Power BI, paired with relational SQL querying for an e-commerce retail schema (customers, products, orders).
+              </p>
+
+              <div class="case-breakdown">
+                <div>
+                  <h4>Business Problem</h4>
+                  <p>Retail teams needed clear visibility into net profit vs. production cost by item, as well as fast SQL answers to management questions on order fulfillment and customer spend.</p>
+                </div>
+                <div>
+                  <h4>Analytical Approach</h4>
+                  <p>Built a Power BI profit-and-cost report for OG Groceries and wrote multi-table JOIN, aggregation, and filtering queries for Lagos Mart across Nigerian cities.</p>
+                </div>
+              </div>
+
+              <div class="kpi-strip">
+                <div class="kpi-item">
+                  <strong>87.95K</strong>
+                  <span>OG Groceries Revenue</span>
+                </div>
+                <div class="kpi-item">
+                  <strong>44.73K</strong>
+                  <span>Cost of Production</span>
+                </div>
+                <div class="kpi-item">
+                  <strong>43.21K</strong>
+                  <span>Net Profit</span>
+                </div>
+                <div class="kpi-item">
+                  <strong>3K</strong>
+                  <span>Units Sold</span>
+                </div>
+              </div>
+
+              <div class="case-actions">
+                <button class="btn btn-secondary btn-sm" data-sql-modal="lagosmart">Inspect Lagos Mart SQL</button>
+                <a href="student_exercise_lagos_mart.sql" download class="btn btn-link">Download .sql</a>
+              </div>
+            </div>
+
+            <div class="case-visual">
+              <figure class="dashboard-frame">
+                <img src="assets/images/groceries-pbi-sales.png" alt="OG Groceries Sales Analysis Power BI dashboard" class="zoomable-img" loading="lazy" />
+                <figcaption>OG Groceries Sales Analysis — Revenue, Cost &amp; Profit in Power BI (click image to enlarge)</figcaption>
+              </figure>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Tableau Workbooks -->
+        <div class="other-work">
+          <div class="other-work-header">
+            <h3>Additional Tableau Workbooks</h3>
+            <p>Completed `.twb` reporting deliverables available for technical review.</p>
+          </div>
+          <div class="workbook-grid">
+            <div class="workbook-card">
+              <span class="workbook-tool">Tableau</span>
+              <h4>HR Analytics Dashboard</h4>
+              <p>Workforce metrics, headcount distribution, and HR KPI tracking workbook.</p>
+              <a href="TABLEAU HR DASHBOARD.twb" download class="btn btn-link">Download .twb</a>
+            </div>
+            <div class="workbook-card">
+              <span class="workbook-tool">Tableau</span>
+              <h4>Deloitte Analytics Task</h4>
+              <p>Structured business case visualization built for consulting-style reporting.</p>
+              <a href="Deloitte TASK.twb" download class="btn btn-link">Download .twb</a>
+            </div>
+            <div class="workbook-card">
+              <span class="workbook-tool">Tableau</span>
+              <h4>Robin Company Dashboard</h4>
+              <p>Executive performance and operational breakdown workbook.</p>
+              <a href="ROBIN COMPANY DASHBOARD.twb" download class="btn btn-link">Download .twb</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Tools -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Technical Stack</p>
+            <h2>Tools &amp; Analytical Capabilities</h2>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Data Querying &amp; Cleaning</h3>
+            <ul>
+              <li><strong>SQL (MySQL &amp; SQLite):</strong> Views, CTEs, multi-table JOINs, CASE type-casting, duplicate &amp; anomaly detection</li>
+              <li><strong>Data Auditing:</strong> Rule-based validation, outlier flagging, missing-value profiling</li>
+              <li><strong>Power Query:</strong> Automated ETL transformations and schema standardization</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>BI &amp; Executive Reporting</h3>
+            <ul>
+              <li><strong>Power BI:</strong> Star-schema modeling, DAX measures, multi-page interactive reports, slicers</li>
+              <li><strong>Tableau Public:</strong> Priority matrices, scatter plots, action filters, stakeholder dashboards</li>
+              <li><strong>Microsoft Excel:</strong> Pivot Tables, KPI cards, slicers, lookup formulas, dashboard wireframing</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Programming &amp; Certification</h3>
+            <ul>
+              <li><strong>Python:</strong> Certified in <em>Data Analysis with Python</em> (New Horizons)</li>
+              <li><strong>Core Libraries:</strong> Pandas, NumPy, Matplotlib fundamentals for tabular analysis</li>
+              <li><strong>Workflow Discipline:</strong> Reproducible query logs, clear business recommendations, stakeholder-ready visuals</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Target Roles -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">Background</p>
+          <h2>Built for clarity, accuracy, and business impact.</h2>
+        </div>
+        <div class="about-body">
+          <p>
+            Based in <strong>Abuja, Nigeria</strong>, I recently completed formal training in Data Analytics—earning my <strong>Data Analysis with Python certificate from New Horizons</strong>—and have built a practical portfolio spanning agriculture supply chains, technology retail, consumer goods, and HR reporting.
+          </p>
+          <p>
+            My focus is straightforward: before building charts, I audit the underlying data for duplicates, unit errors, and missing records so decision-makers can trust every number on the screen. I am available for <strong>Remote, Hybrid, or On-site</strong> opportunities across <strong>Data Analyst, Business Intelligence Analyst, Junior Data Analyst, and Reporting Analyst</strong> roles.
+          </p>
+          <div class="cert-badge">
+            <span class="cert-title">Data Analysis with Python</span>
+            <span class="cert-issuer">New Horizons · Verified Training Certificate</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Open to Data &amp; BI Opportunities</h2>
+          <p class="contact-sub">
+            Available for full-time roles, internships, and analytics projects (Remote, Hybrid, or On-site in Abuja).
+          </p>
+        </div>
+        <div class="contact-actions">
+          <div class="contact-row">
+            <span class="contact-label">Email</span>
+            <div class="contact-value-group">
+              <a id="email-link" href="mailto:ogsammie07@gmail.com">ogsammie07@gmail.com</a>
+              <button id="copy-email-btn" class="btn btn-secondary btn-sm" type="button">Copy</button>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Location</span>
+            <span>Abuja, Nigeria (Remote / Hybrid / On-site)</span>
+          </div>
+          <div class="contact-links">
+            <a id="linkedin-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">LinkedIn</a>
+            <a id="github-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+            <a id="tableau-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Tableau Public</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> Oluyide Samuel Gbolahan</span>
+      <span>Data Analyst · SQL · Power BI · Excel · Tableau · Python</span>
+    </div>
+  </footer>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightbox" class="modal" hidden aria-hidden="true" role="dialog" aria-label="Dashboard image preview">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-image-dialog">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close preview">&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="modal-caption"></p>
+    </div>
+  </div>
+
+  <!-- SQL Code Modal -->
+  <div id="sql-modal" class="modal" hidden aria-hidden="true" role="dialog" aria-label="SQL deliverable viewer">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-sql-dialog">
+      <div class="sql-modal-header">
+        <div>
+          <h3 id="sql-modal-title">SQL Deliverable</h3>
+          <p id="sql-modal-subtitle" class="sql-modal-subtitle"></p>
+        </div>
+        <div class="sql-modal-controls">
+          <button id="copy-sql-btn" class="btn btn-secondary btn-sm" type="button">Copy SQL</button>
+          <button class="modal-close" type="button" data-close-modal aria-label="Close SQL viewer">&times;</button>
+        </div>
+      </div>
+      <pre class="sql-code-block"><code id="sql-modal-code"></code></pre>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
